@@ -1,0 +1,37 @@
+
+{% extends 'base.html' %}
+{% block content %}
+<h1 class="mb-4">Restaurants & Menu</h1>
+<div class="row g-3">
+  {% for restaurant in restaurants %}
+  <div class="col-12">
+    <div class="card">
+      <div class="card-body">
+        <h3>{{ restaurant.name }}</h3>
+        <p>{{ restaurant.description }}</p>
+        <div class="row">
+          {% for item in restaurant.items.all %}
+          <div class="col-md-4">
+            <div class="card mb-3">
+              {% if item.image_url %}
+              <!-- <img src="{{ item.image_url }}" class="card-img-top" alt="{{ item.name }}"> -->
+              {% endif %}
+              <div class="card-body">
+                <h5 class="card-title">{{ item.name }}</h5>
+                <p class="card-text">{{ item.description|truncatechars:100 }}</p>
+                <p class="card-text"><strong>₹{{ item.price }}</strong></p>
+                <a href="{% url 'item_detail' item.pk %}" class="btn btn-sm btn-outline-primary">View</a>
+                <a href="{% url 'cart_add' item.pk %}" class="btn btn-sm btn-primary">Add to Cart</a>
+              </div>
+            </div>
+          </div>
+          {% endfor %}
+        </div>
+      </div>
+    </div>
+  </div>
+  {% empty %}
+  <p>No restaurants yet. Add some via admin.</p>
+  {% endfor %}
+</div>
+{% endblock %}

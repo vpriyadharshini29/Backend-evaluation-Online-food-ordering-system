@@ -1,0 +1,98 @@
+[
+  {
+    "model": "menu.restaurant",
+    "pk": 1,
+    "fields": {
+      "name": "Spice House",
+      "description": "Authentic Indian cuisine with vibrant spices and traditional recipes."
+    }
+  },
+  {
+    "model": "menu.restaurant",
+    "pk": 2,
+    "fields": {
+      "name": "Pasta Palace",
+      "description": "Delicious Italian pastas and wood-fired pizzas served fresh daily."
+    }
+  },
+  {
+    "model": "menu.restaurant",
+    "pk": 3,
+    "fields": {
+      "name": "Sushi World",
+      "description": "Fresh Japanese sushi, sashimi, and rolls crafted by expert chefs."
+    }
+  },
+  {
+    "model": "menu.menuitem",
+    "pk": 1,
+    "fields": {
+      "restaurant": 1,
+      "name": "Paneer Tikka",
+      "description": "Grilled cottage cheese cubes marinated in spiced yogurt.",
+      "price": "199.00",
+      "available": true,
+      "image_url": "https://images.unsplash.com/photo-1627308595229-7830a5c91f9f"
+    }
+  },
+  {
+    "model": "menu.menuitem",
+    "pk": 2,
+    "fields": {
+      "restaurant": 1,
+      "name": "Butter Chicken",
+      "description": "Tender chicken pieces cooked in rich creamy tomato sauce.",
+      "price": "249.00",
+      "available": true,
+      "image_url": "https://images.unsplash.com/photo-1606755962773-d324d4f800c3"
+    }
+  },
+  {
+    "model": "menu.menuitem",
+    "pk": 3,
+    "fields": {
+      "restaurant": 2,
+      "name": "Margherita Pizza",
+      "description": "Classic pizza with mozzarella, tomato sauce, and basil.",
+      "price": "399.00",
+      "available": true,
+      "image_url": "https://images.unsplash.com/photo-1601924582971-b9743d4b6b4a"
+    }
+  },
+  {
+    "model": "menu.menuitem",
+    "pk": 4,
+    "fields": {
+      "restaurant": 2,
+      "name": "Spaghetti Carbonara",
+      "description": "Creamy spaghetti pasta tossed with egg, cheese, and pancetta.",
+      "price": "349.00",
+      "available": true,
+      "image_url": "https://images.unsplash.com/photo-1603133872878-684f24a04c39"
+    }
+  },
+  {
+    "model": "menu.menuitem",
+    "pk": 5,
+    "fields": {
+      "restaurant": 3,
+      "name": "Salmon Sashimi",
+      "description": "Freshly sliced salmon served with soy sauce and wasabi.",
+      "price": "499.00",
+      "available": true,
+      "image_url": "https://images.unsplash.com/photo-1579871494447-9811cf80d66c"
+    }
+  },
+  {
+    "model": "menu.menuitem",
+    "pk": 6,
+    "fields": {
+      "restaurant": 3,
+      "name": "California Roll",
+      "description": "Crab meat, cucumber, and avocado wrapped in seaweed and rice.",
+      "price": "299.00",
+      "available": true,
+      "image_url": "https://images.unsplash.com/photo-1602016752991-f6e8f1dc9b5b"
+    }
+  }
+]
