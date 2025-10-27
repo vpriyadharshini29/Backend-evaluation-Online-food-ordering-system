@@ -1,8 +1,9 @@
-
 {% extends 'base.html' %}
 {% block content %}
-<h2>Order Placed</h2>
-<p>Thanks {{ order.name }} — your order #{{ order.id }} has been placed.</p>
-<p>Total paid: ₹{{ order.total }}</p>
-<a href="{% url 'menu_list' %}" class="btn btn-primary">Back to Menu</a>
+<div class="text-center py-5">
+  <h2 class="text-success mb-3">🎉 Order Placed Successfully!</h2>
+  <p>Thanks <strong class="text-warning">{{ order.name }}</strong> — your order #{{ order.id }} has been placed.</p>
+  <p>Total Paid: <strong class="text-warning">₹{{ order.total }}</strong></p>
+  <a href="{% url 'menu_list' %}" class="btn btn-primary mt-3">Back to Menu</a>
+</div>
 {% endblock %}
